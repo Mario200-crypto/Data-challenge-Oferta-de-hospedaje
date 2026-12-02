@@ -1,0 +1,6 @@
+modelo,var,coef,ee,p,efecto_%
+creados (ID),mundial,0.1178,0.0633,0.0826,12.5004
+creados x sede,mundial,0.081,0.0797,0.3255,8.4342
+creados x sede,mundial:sede,0.2945,0.0886,0.0046,34.247
+creados anfitrión único,mundial,0.1459,0.0581,0.0239,15.7133
+placebo 2025,plac,-0.1074,0.0627,0.1076,-10.1803

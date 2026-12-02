@@ -1,0 +1,10 @@
+y,variable,coef,ee,p,efecto_%
+ln_creados,antic,0.6504,0.0911,0.0,91.6266
+ln_creados,torneo,0.1743,0.0648,0.0168,19.0464
+ln_creados,despues,-0.377,0.0971,0.0015,-31.4102
+ln_activos,antic,0.0457,0.0114,0.0011,4.6753
+ln_activos,torneo,0.059,0.0197,0.0092,6.076
+ln_activos,despues,0.0034,0.0173,0.8479,0.3378
+ln_primera_res,antic,0.3839,0.0518,0.0,46.7985
+ln_primera_res,torneo,0.6098,0.0827,0.0,83.9986
+ln_primera_res,despues,0.0301,0.0481,0.5405,3.0564
